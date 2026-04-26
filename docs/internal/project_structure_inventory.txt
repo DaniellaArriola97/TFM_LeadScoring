@@ -1,0 +1,44 @@
+﻿Inventario de estructura del proyecto
+Ruta raiz: C:\Users\Daniella Arriola\Documents\TFM\TFM_LeadScoring
+Exclusiones: .venv, .venv-1, .venv_jupyter, __pycache__
+Fecha de generacion: 2026-04-23
+
+CARPETAS PRINCIPALES
+--------------------
+app
+dashboard
+data
+docs
+notebooks
+reports
+sql
+
+ARCHIVOS RAIZ
+-------------
+.env.example | 198 bytes
+.gitignore | 1341 bytes
+docker-compose.yml | 635 bytes
+README.md | 4021 bytes
+requirements.txt | 112 bytes
+TFM_LeadScoring.code-workspace | 349 bytes
+
+NOTEBOOKS
+---------
+01_eda_worldbank_projects.ipynb
+02_feature_engineering.ipynb
+03_lead_scoring_model.ipynb
+04_results_interpretation.ipynb
+
+DOCUMENTOS
+----------
+docs\annexes\annex_index.md
+docs\common_mistakes_to_avoid.md
+docs\data_dictionary.md
+docs\internal\extract_limitations.md
+docs\internal\project_structure_inventory.txt
+docs\limitations.md
+docs\methodology.md
+docs\professional_standard.md
+docs\project_freeze_checklist.md
+docs\technical_architecture.md
+docs\vscode_organization.md
